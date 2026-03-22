@@ -1,0 +1,25 @@
+:root {
+  --bg-black: #000000;
+  --accent-cyan: #00C8C8;
+  --text-white: #FFFFFF;
+  --text-gray: #888888;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+body {
+  margin: 0;
+  background-color: var(--bg-black);
+  color: var(--text-white);
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.App {
+  width: 100%;
+}
